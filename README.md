@@ -2,6 +2,10 @@
 
 An AI-powered virtual simulation system for performing Motivational Interviewing (MI) therapy techniques. This proof-of-concept demonstrates that a multi-agent architecture (Therapist + Evaluator-in-the-loop) achieves higher MI fidelity than naive or single-agent approaches.
 
+## Research use and limitations
+
+This is a simulation-based research prototype, not a therapy service. MI rubric scores and linguistic or sentiment measures do not establish therapeutic effectiveness, patient benefit, or safety in clinical use. Generated dialogue and evaluator feedback require qualified human review. Use fictional inputs; do not supply identifiable patient information or confidential therapy transcripts to the external model services. Hosted-model changes and stochastic responses can prevent exact numerical reproduction even with the same experiment settings.
+
 ## Research Goal
 
 Design an MI Therapist agent and demonstrate that a multi-agent setup (Therapist + Evaluator-in-the-loop) produces higher MI fidelity than:
